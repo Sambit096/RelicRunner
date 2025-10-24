@@ -1,0 +1,31 @@
+# Normalize line endings for text
+* text=auto
+
+# Treat these as text explicitly
+*.cs      text
+*.json    text
+*.yaml    text
+*.yml     text
+*.md      text
+*.txt     text
+*.shader  text
+*.cginc   text
+*.uxml    text
+*.uss     text
+
+# Binary files (no EOL conversion)
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.mp3     binary
+*.wav     binary
+*.ogg     binary
+*.fbx     binary
+*.prefab  binary
+*.unity   binary
+*.asset   binary
+*.dll     binary
+
+# Optional: keep shell scripts with LF (useful if you work with Mac/Linux teammates)
+*.sh      text eol=lf

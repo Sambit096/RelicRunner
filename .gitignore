@@ -1,0 +1,35 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Asset Store / cache
+Library/PackageCache/
+AssetStore/
+
+# IDE & system
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.tmp
+*.svd
+.DS_Store
+Thumbs.db
+
+# Crash dumps
+sysinfo.txt
+
+# Keep these tracked
+!ProjectSettings/
+!Packages/manifest.json
+!Packages/packages-lock.json

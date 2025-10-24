@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Climbing
+  - Player
+  - Background
+  - Bouncing
+  - Enemies
+  - Hazards
+  - Bullets
+  - Interactables
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 78533737
+    locked: 0
+  - name: Water
+    uniqueID: 1550442209
+    locked: 0
+  - name: Platforms
+    uniqueID: 2916261033
+    locked: 0
+  - name: Climbing
+    uniqueID: 3447454849
+    locked: 0
+  - name: Hazards
+    uniqueID: 1231927927
+    locked: 0
+  - name: Interactables
+    uniqueID: 1083906071
+    locked: 0
+  - name: Enemies
+    uniqueID: 3771670375
+    locked: 0
+  - name: Player
+    uniqueID: 2416432969
+    locked: 0
